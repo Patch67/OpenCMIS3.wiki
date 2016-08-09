@@ -6,7 +6,8 @@ It was originally written to meet the needs of the Communication Specialist Coll
 
 The application uses Django and Bootstrap frameworks.
 
-Django was used to make Pinterst, Instagram, Spotify to name just a few. So it is well up to the task of serveing multiple users.
+Django was used to make Pinterst, Instagram and Spotify to name just a few. So it is well up to the task of serveing multiple users.
+
 Bootstrap was written by Twitter then made free, it is the number one front end framework.  If it's good enough for Twitter, it's good enough for me.
 
 
