@@ -9,3 +9,13 @@ Get up to speed with GitHub.
 
 Get up to speed with PyCharm.
 
+Download the application from GutHub.
+Fork the hub develop your code then send me a Pull request.
+I'll look at the code and if it's all OK I'll pull it into the main branch.
+
+I have written several guides for would be contributers ...
+
+###How to extend Student with a simple one to one extension.
+This explains how you can add your own attributes to the code without actually changing the core functionality, i.e. keeping your own code as a separate module.
+
+
