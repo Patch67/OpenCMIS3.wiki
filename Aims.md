@@ -25,7 +25,7 @@ I aim to provide: -
 
 13. a visually appealing system
 
-14. a user firendly system with consistent user inteface operations.
+14. a user friendly system with consistent user inteface operations.
 
 15. a secure website conforming to the latest industry practice; i.e. Cross Site Scripting proof, Form forgery proof, etc.
 
