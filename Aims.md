@@ -29,4 +29,7 @@ I aim to provide: -
 
 15. a secure website conforming to the latest industry practice; i.e. Cross Site Scripting proof, Form forgery proof, etc.
 
-16. easy yet robust backup rstore functionality; though this may be as much a function of the underlying OS and implementation than the actual application.
+16. easy yet robust backup restore functionality; though this may be as much a function of the underlying OS and implementation than the actual application.
+
+17. A system to import data from an existing ILR file.  This obviously contains all the data required for an ILR and therefore much of thew data you would want in your CMIS program.  It would make transferring in from a foreign system much easier.
+
