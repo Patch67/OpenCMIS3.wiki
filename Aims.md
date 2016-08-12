@@ -1,7 +1,7 @@
 I aim to provide: -
 1. a useable system which will allow us to write custom pages whereas our main Database will not.
 
-2. a web based application using Open Source applications and tools.
+**2. a web based application using Open Source applications and tools.**
 
 3. basic student data; name, date_of_birth, ULN, etc.
 
@@ -15,7 +15,7 @@ I aim to provide: -
 
 8. a solid system which will handle data changes over upgrades robustly.
 
-9. an import / export facility to allow data to migrated in or out using standard file formats.
+**9. an import / export facility to allow data to migrated in or out using standard file formats.**
 
 10. rule based inteligence which can alert specific user groups on a specified trigger or event.
 
@@ -23,7 +23,7 @@ I aim to provide: -
 
 12. a system to output ILR submissions in the format specified by the SFA.
 
-13. a visually appealing system
+**13. a visually appealing system**
 
 14. a user friendly system with consistent user inteface operations.
 
