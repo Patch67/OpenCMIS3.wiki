@@ -4,7 +4,7 @@ By this time next year I hope to have a fully functioning system meeting all of 
 At this point I hope to migrate away from the commercial product we currently use.
 
 ### October 2016
-Working system running on Apache and SQL servers, i.e. non development mode.
+Working system running on Nginx, Virtualenvs, Gunicorn.
 
 Specific customisations we need: -
 * Baseline Assessments
