@@ -20,6 +20,10 @@ Changed dB from sqlite3 to Postures.
 
 Mastered git. this took way too long.
 
+Implemented unit testing for the work done so far. This has proved really useful and gives me peace of mind.
+
+Implemented permissions via change users and groups and implemented an import routine to create users from CSV files. This makes it easier to rollout to staff.
+
 So now I have a stable system that I can demo to staff but not a lot of progress to show.  This is disappointing.  I hoped to have achieved more by now.
 
  
