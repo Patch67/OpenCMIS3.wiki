@@ -12,5 +12,16 @@ Specific customisations we need: -
 * Destination info
 * Work experience info
 
+### Progress Report October 2016
+I have a working production server using Nginx and Gunicorn on Ubuntu 16.02.
+This took way too long.
+
+Changed dB from sqlite3 to Postures.
+
+Mastered git. this took way too long.
+
+So now I have a stable system that I can demo to staff but not a lot of progress to show.  This is disappointing.  I hoped to have achieved more by now.
+
+ 
 ### November 2016
 * Behaviour management
